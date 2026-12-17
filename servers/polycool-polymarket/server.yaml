@@ -1,0 +1,16 @@
+name: polycool-polymarket
+type: remote
+meta:
+  category: finance
+  tags:
+    - finance
+    - prediction-markets
+    - market-data
+    - remote
+about:
+  title: Polycool Polymarket Data
+  description: Live Polymarket odds, price history, top traders, smart money and whale trades. Read-only, no API key.
+  icon: https://polycoolapp.com/favicon.png
+remote:
+  transport_type: streamable-http
+  url: https://polycoolapp.com/mcp
